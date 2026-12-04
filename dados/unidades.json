@@ -1802,7 +1802,7 @@
    "materia_prima": "other",
    "materia_prima_pt": "Outra ou não declarada",
    "etapa": "application",
-   "etapa_pt": "Em estudo, sem registo",
+   "etapa_pt": "Pedido em avaliação",
    "reconversao": "não",
    "estado_registos": "Não consta do Atlas LNEG · DGEG (lista de 24-11-2026): Avaliação do pedido",
    "gwh_ano": null,
